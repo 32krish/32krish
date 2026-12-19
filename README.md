@@ -147,6 +147,7 @@ An end-to-end Formula 1 race prediction and simulation system developed using hi
 </p>
 
 
+---
 
 ## 🤝 Connect With Me
 
@@ -154,11 +155,12 @@ An end-to-end Formula 1 race prediction and simulation system developed using hi
   <a href="https://github.com/32krish">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-
   <a href="https://www.linkedin.com/in/sharma-krish-7bb836363/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
+
+
 ---
 
 <p align="center">
@@ -166,4 +168,3 @@ An end-to-end Formula 1 race prediction and simulation system developed using hi
   <br/><br/>
   <b>Turning Data into Insights, and Insights into Impact.</b>
 </p>
-\<p align="center">   ⭐ Thanks for visiting my GitHub profile!   \<br/>\<br/>   \<b>Turning Data into Insights, and Insights into Impact.\</b> \</p>
