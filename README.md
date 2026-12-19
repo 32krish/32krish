@@ -134,16 +134,18 @@ An end-to-end Formula 1 race prediction and simulation system developed using hi
 - **DataCamp** – Data Manipulation in SQL
 
 ---
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=32krish&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=32krish&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=32krish&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=32krish&layout=compact&theme=tokyonight&hide_border=true&hide=Jupyter%20Notebook" height="165" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=32krish&theme=tokyonight&hide_border=true" />
 </p>
+
 
 ## 🤝 Connect With Me
 
