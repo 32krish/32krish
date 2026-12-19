@@ -1,77 +1,154 @@
-# Hi, I'm Krish Sharma 👋
+# 👋 Hi, I'm Krish Sharma
 
-### Aspiring Data Analyst | Python | SQL | Power BI
+### Aspiring Data Analyst | Python | SQL | Power BI | Machine Learning
 
-🎓 B.Tech Computer Science & Engineering student specializing in Big Data Analytics at Ganpat University.
+🎓 B.Tech Computer Science & Engineering (Big Data Analytics) student at Ganpat University, Gujarat, India.
 
-📊 Passionate about data analytics, business intelligence, data visualization, and transforming raw data into actionable business insights.
+📊 Passionate about transforming raw data into meaningful insights, developing interactive dashboards, and building data-driven solutions to solve real-world business problems.
 
-## 🚀 About Me
-
-- 🎓 Pursuing B.Tech in CSE (Big Data Analytics).
-- 💻 Interested in Data Analytics and Business Intelligence.
-- 📈 Building practical projects using Python, SQL, MySQL and Power BI.
-- 🔍 Enjoy exploring datasets, identifying trends and solving business problems through data.
-- 🌱 Currently improving my skills in Power BI, DAX and advanced SQL.
-- 🎯 Aspiring to start my professional career as a Data Analyst.
-
-## 🛠️ Technical Skills
-
-**Programming & Analysis**
-- Python
-- SQL
-- Pandas
-- NumPy
-
-**Data Visualization**
-- Microsoft Power BI
-- Matplotlib
-- Seaborn
-- Excel
-
-**Database**
-- MySQL
-- MongoDB
-
-**Tools & Technologies**
-- Jupyter Notebook
-- VS Code
-- Git & GitHub
-- Anaconda
-
-## 📊 Featured Projects
-
-### 1. Executive Sales & Business Performance Analysis
-
-An end-to-end data analytics project using the Olist Brazilian E-Commerce dataset (2016–2018).
-
-**Tools:** Power BI, Python, Pandas, SQL, MySQL
-
-**Key Analysis:**
-- Executive sales performance and revenue analysis.
-- Product category and payment method analysis.
-- Customer behaviour and segmentation.
-- Delivery performance and customer satisfaction.
-- Interactive four-page Power BI dashboard.
-
-🔗 [View Project on GitHub](https://github.com/32krish/Executive-Sales-Business-Performance-Analysis)
-
-## 📚 Certifications
-
-- IBM – Python 101 for Data Science
-- IBM – Java Fundamentals
-- DataCamp – Introduction to Python
-- DataCamp – Introduction to SQL
-- DataCamp – Data Manipulation in SQL
-
-## 📫 Connect With Me
-
-- GitHub: [@32krish](https://github.com/32krish)
-- LinkedIn: Add your LinkedIn profile URL here.
-- Email: Add your professional email address here.
+💡 Interested in Data Analytics, Business Intelligence, Predictive Analytics, and Machine Learning.
 
 ---
 
-⭐ Thank you for visiting my profile!
+## 🚀 About Me
 
-I'm always interested in learning, building projects and exploring opportunities in Data Analytics.
+- 🎓 Pursuing B.Tech in Computer Science & Engineering (Big Data Analytics).
+- 📍 Ahmedabad, Gujarat, India.
+- 📊 Passionate about Data Analytics and Business Intelligence.
+- 🐍 Working with Python, Pandas, NumPy and SQL for data analysis.
+- 📈 Developing interactive dashboards and reports using Microsoft Power BI.
+- 🗄️ Working with MySQL and MongoDB databases.
+- 🤖 Exploring Machine Learning and predictive analytics.
+- 🏎️ Interested in applying data science to real-world problems, including Formula 1 racing.
+- 🌱 Continuously learning and improving my technical and analytical skills.
+- 🎯 Aspiring to build a career in Data Analytics.
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming & Data Analysis
+
+
+
+\
+
+
+### Data Visualization & Business Intelligence
+
+
+
+\
+
+
+### Machine Learning & Predictive Analytics
+
+
+\
+
+
+### Databases
+
+\
+
+
+### Tools & Development
+
+
+
+\
+
+
+---
+
+## 💼 Featured Projects
+
+### 📊 1. Executive Sales & Business Performance Analysis
+
+**End-to-End Data Analytics | SQL | Python | MySQL | Power BI**
+
+An end-to-end e-commerce analytics project using the Olist Brazilian E-Commerce dataset. The project transforms raw transactional data into meaningful business insights through SQL analysis, Python-based data processing, and interactive Power BI dashboards.
+
+**Technologies:** MySQL 8.4, Python 3.12, Pandas, NumPy, Matplotlib, Seaborn, SQLAlchemy, PyMySQL, Power BI.
+
+**Key Highlights:**
+
+- Imported, structured and validated nine interconnected e-commerce datasets in MySQL.
+- Developed 40 SQL business analysis queries covering sales, customers, products, payments, sellers and delivery performance.
+- Performed data cleaning, exploratory data analysis and customer segmentation using Python.
+- Classified 93,358 delivered customers into one-time, occasional and loyal customer segments.
+- Generated 19 analytical CSV exports for Power BI.
+- Developed a four-page interactive Power BI dashboard.
+- Analyzed sales performance, product categories, customer behaviour, regional sales and delivery efficiency.
+- Evaluated the relationship between delivery performance and customer satisfaction.
+
+**Key Business Findings:**
+
+| Business KPI          |          Result |
+| --------------------- | --------------: |
+| Product Revenue       | R$13.22 Million |
+| Average Order Value   |        R$137.04 |
+| On-Time Delivery Rate |          91.88% |
+| Average Delivery Time |       12.5 Days |
+| Average Review Score  |        4.16 / 5 |
+
+🔗 [**View Project Repository**](https://github.com/32krish/Executive-Sales-Business-Performance-Analysis)
+
+---
+
+### 🏎️ 2. GridLogic – F1 Race Prediction & Simulation System
+
+**Machine Learning | Predictive Analytics | Formula 1 Telemetry**
+
+An end-to-end Formula 1 race prediction and simulation system developed using historical racing telemetry data, FastF1 API integration and an XGBoost machine learning model.
+
+**Technologies:** Python, FastF1 API, XGBoost, Scikit-learn, Pandas, NumPy, Matplotlib.
+
+**Key Highlights:**
+
+- Integrated the FastF1 API to collect historical Formula 1 lap and telemetry data.
+- Processed 4,651 clean racing laps across five seasons (2019–2023).
+- Engineered 12 predictive features using sector timings, tyre information, driver performance and grid position.
+- Developed an XGBoost regression model with GridSearchCV and 3-fold cross-validation.
+- Built a deterministic lap-by-lap race simulation engine.
+- Developed animated Formula 1 race visualizations featuring driver positions, leaderboards and DRS zones.
+- Implemented interactive visualization controls for adjusting simulation speed and resetting the race.
+
+**Documented Model Results – 2022 Italian Grand Prix:**
+
+| Evaluation Metric       |        Result |
+| ----------------------- | ------------: |
+| Lap Time Prediction MAE | 0.274 seconds |
+| Top-3 Accuracy          |          100% |
+| Within ±2 Positions     |           75% |
+| Spearman Correlation    |          0.87 |
+
+🔗 [**View GridLogic F1 Project**](https://github.com/32krish/GridLogic-F1-Prediction)
+
+---
+
+## 📚 Certifications
+
+- **IBM** – Python 101 for Data Science
+- **IBM** – Java Fundamentals
+- **DataCamp** – Introduction to Python
+- **DataCamp** – Introduction to SQL
+- **DataCamp** – Data Manipulation in SQL
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=32krish&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=32krish\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=32krish&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=32krish\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=32krish&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=32krish\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+## 🤝 Connect With Me
+
+\<p align="center">   \<a href="[https://github.com/32krish](https://github.com/32krish)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/sharma-krish-7bb836363/](https://www.linkedin.com/in/sharma-krish-7bb836363/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+
+---
+
+\<p align="center">   ⭐ Thanks for visiting my GitHub profile!   \<br/>\<br/>   \<b>Turning Data into Insights, and Insights into Impact.\</b> \</p>
