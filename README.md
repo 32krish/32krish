@@ -181,29 +181,41 @@ The platform integrates historical Formula 1 data through FastF1 and provides an
 - **DataCamp** – Introduction to SQL
 - **DataCamp** – Data Manipulation in SQL
 
+
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=32krish&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=32krish\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=32krish&layout=compact&theme=tokyonight&hide_border=true&hide=Jupyter%20Notebook](https://github-readme-stats.vercel.app/api/top-langs/?username=32krish\&layout=compact\&theme=tokyonight\&hide_border=true\&hide=Jupyter%20Notebook)" height="165" />
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=32krish&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=32krish&layout=compact&theme=tokyonight&hide_border=true&hide=Jupyter%20Notebook" height="165" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=32krish&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=32krish\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=32krish&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="center">   \<a href="[https://github.com/32krish](https://github.com/32krish)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/sharma-krish-7bb836363/](https://www.linkedin.com/in/sharma-krish-7bb836363/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/32krish">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/sharma-krish-7bb836363/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my GitHub profile!
-&#x20; \<br/>\<br/>
-&#x20; \<b>Turning Data into Insights, and Insights into Impact.\</b>
-\</p>
+<p align="center">
+  ⭐ Thanks for visiting my GitHub profile!
+  <br/><br/>
+  <b>Turning Data into Insights, and Insights into Impact.</b>
+</p>
+---
