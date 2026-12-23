@@ -218,4 +218,3 @@ The platform integrates historical Formula 1 data through FastF1 and provides an
   <br/><br/>
   <b>Turning Data into Insights, and Insights into Impact.</b>
 </p>
----
